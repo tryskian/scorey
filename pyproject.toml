@@ -10,10 +10,10 @@ readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
   "idna==3.20",
-  "openai==3.22.1",
-  "openai-agents==0.22.3",
+  "openai==3.60.0",
+  "openai-agents==0.26.0",
   "PyJWT==2.15.1",
-  "python-dotenv==1.2.3",
+  "python-dotenv==1.2.4",
   "starlette==1.7.0",
   "urllib3==2.8.0",
 ]
@@ -21,12 +21,12 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
   "build==1.6.1",
-  "mypy==2.3.1",
+  "mypy==2.4.1",
   "pip-audit==2.10.1",
   "pre-commit==4.6.2",
-  "pytest==9.1.1",
+  "pytest==9.2.0",
   "pytest-cov==7.1.0",
-  "ruff==0.16.9",
+  "ruff==0.17.6",
 ]
 
 [project.scripts]
